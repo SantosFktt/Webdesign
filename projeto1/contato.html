@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foo Fighters - Contato | Projeto 1</title>
+</head>
+<body>
+    <a id="topo"></a>
+
+    <!-- CABEÇALHO PRINCIPAL E BANNER -->
+    <header>
+        <figure>
+            <img src="imagens/banda-banner.jpg" alt="Banner dos Foo Fighters" width="100%">
+            <figcaption>
+                <small><strong>Foo Fighters</strong> &mdash; Fale Conosco e Faça Parte do Fã-Clube</small>
+            </figcaption>
+        </figure>
+
+        <!-- MENU DE NAVEGAÇÃO ENTRE AS 6 PÁGINAS -->
+        <nav>
+            <p>
+                <b>Navegação:</b>
+                [ <a href="index.html">Início</a> ] |
+                [ <a href="historia.html">História</a> ] |
+                [ <a href="trilha.html">Discografia</a> ] |
+                [ <a href="news.html">Notícias</a> ] |
+                [ <a href="agenda.html">Agenda de Shows</a> ] |
+                [ <b>Contato</b> ]
+            </p>
+        </nav>
+        <hr>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main>
+        <h1>Central de Contato e Fã-Clube Oficial</h1>
+        <p>
+            Deseja entrar em contato com os administradores deste portal, compartilhar uma história pessoal sobre como a música do <strong>Foo Fighters</strong> marcou sua vida ou se cadastrar no boletim informativo dos fãs? Preencha o formulário completo abaixo:
+        </p>
+
+        <!-- FORMULÁRIO COMPLETO COM TODAS AS VARIANTES DE INPUTS -->
+        <form action="#" method="post">
+            
+            <!-- GRUPO 1: DADOS PESSOAIS -->
+            <fieldset>
+                <legend><strong>1. Dados Pessoais de Identificação</strong></legend>
+                <p>
+                    <label for="campo-nome">Nome Completo: (*)</label><br>
+                    <input type="text" id="campo-nome" name="nome" size="50" required placeholder="Digite seu nome completo">
+                </p>
+                <p>
+                    <label for="campo-email">Endereço de E-mail: (*)</label><br>
+                    <input type="email" id="campo-email" name="email" size="50" required placeholder="exemplo@dominio.com">
+                </p>
+                <p>
+                    <label for="campo-telefone">Telefone / WhatsApp:</label><br>
+                    <input type="tel" id="campo-telefone" name="telefone" size="30" placeholder="(48) 99999-9999">
+                </p>
+                <p>
+                    <label for="campo-nascimento">Data de Nascimento:</label><br>
+                    <input type="date" id="campo-nascimento" name="nascimento">
+                </p>
+                <p>
+                    <label for="campo-idade">Idade:</label><br>
+                    <input type="number" id="campo-idade" name="idade" min="10" max="110" value="20">
+                </p>
+                <p>
+                    <label for="campo-cidade">Cidade e Estado:</label><br>
+                    <input type="text" id="campo-cidade" name="cidade" size="40" placeholder="Ex: Palhoça / SC">
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- GRUPO 2: PREFERÊNCIAS MUSICAIS -->
+            <fieldset>
+                <legend><strong>2. Experiência e Preferências Musicais</strong></legend>
+                <p>
+                    <label for="campo-album">Qual é o seu álbum favorito do Foo Fighters?</label><br>
+                    <select id="campo-album" name="album_favorito">
+                        <option value="">-- Selecione uma opção --</option>
+                        <optgroup label="Fase Inicial (Anos 90)">
+                            <option value="ff1995">Foo Fighters (1995)</option>
+                            <option value="colour1997">The Colour and the Shape (1997)</option>
+                            <option value="nothing1999">There Is Nothing Left to Lose (1999)</option>
+                        </optgroup>
+                        <optgroup label="Fase de Consolidação (Anos 2000)">
+                            <option value="one2002">One by One (2002)</option>
+                            <option value="honor2005">In Your Honor (2005)</option>
+                            <option value="echoes2007">Echoes, Silence, Patience &amp; Grace (2007)</option>
+                        </optgroup>
+                        <optgroup label="Fase Contemporânea (2010 até hoje)">
+                            <option value="wasting2011">Wasting Light (2011)</option>
+                            <option value="sonic2014">Sonic Highways (2014)</option>
+                            <option value="concrete2017">Concrete and Gold (2017)</option>
+                            <option value="medicine2021">Medicine at Midnight (2021)</option>
+                            <option value="here2023">But Here We Are (2023)</option>
+                        </optgroup>
+                    </select>
+                </p>
+
+                <p>
+                    <b>Você já compareceu a algum show da banda ao vivo?</b><br>
+                    <input type="radio" id="show-sim" name="experiencia_show" value="sim">
+                    <label for="show-sim">Sim, já estive presente em um concerto!</label><br>
+                    <input type="radio" id="show-nao" name="experiencia_show" value="nao" checked>
+                    <label for="show-nao">Não, mas pretendo ir no próximo.</label>
+                </p>
+
+                <p>
+                    <b>Selecione as canções que não podem faltar na sua playlist:</b><br>
+                    <input type="checkbox" id="musica-everlong" name="musicas[]" value="Everlong" checked>
+                    <label for="musica-everlong">Everlong</label><br>
+                    <input type="checkbox" id="musica-pretender" name="musicas[]" value="The Pretender" checked>
+                    <label for="musica-pretender">The Pretender</label><br>
+                    <input type="checkbox" id="musica-best" name="musicas[]" value="Best of You">
+                    <label for="musica-best">Best of You</label><br>
+                    <input type="checkbox" id="musica-fly" name="musicas[]" value="Learn to Fly">
+                    <label for="musica-fly">Learn to Fly</label><br>
+                    <input type="checkbox" id="musica-hero" name="musicas[]" value="My Hero">
+                    <label for="musica-hero">My Hero</label><br>
+                    <input type="checkbox" id="musica-rescued" name="musicas[]" value="Rescued">
+                    <label for="musica-rescued">Rescued</label>
+                </p>
+
+                <p>
+                    <label for="campo-nivel">Qual o seu nível de fanatismo pelo rock do Foo Fighters? (1 a 10):</label><br>
+                    <input type="range" id="campo-nivel" name="nivel_fa" min="1" max="10" value="10">
+                </p>
+
+                <p>
+                    <label for="campo-foto">Deseja enviar uma foto sua com camiseta ou ingresso da banda?</label><br>
+                    <input type="file" id="campo-foto" name="foto_fa" accept="image/*">
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- GRUPO 3: MENSAGEM LIVRE -->
+            <fieldset>
+                <legend><strong>3. Mensagem e Comentários</strong></legend>
+                <p>
+                    <label for="campo-assunto">Assunto da Mensagem:</label><br>
+                    <input type="text" id="campo-assunto" name="assunto" size="50" placeholder="Ex: Sugestão para o site ou depoimento de fã">
+                </p>
+                <p>
+                    <label for="campo-mensagem">Escreva seu comentário ou depoimento: (*)</label><br>
+                    <textarea id="campo-mensagem" name="mensagem" rows="7" cols="70" required placeholder="Escreva aqui seu recado..."></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="campo-termos" name="aceite_newsletter" required>
+                    <label for="campo-termos">Declaro que li e concordo em receber novidades sobre turnês e lançamentos por e-mail.</label>
+                </p>
+            </fieldset>
+
+            <br>
+
+            <!-- BOTÕES DE SUBMISSÃO E LIMPEZA -->
+            <p>
+                <button type="submit"><strong>Enviar Mensagem / Cadastrar</strong></button>
+                &nbsp;&nbsp;
+                <button type="reset">Limpar Todos os Campos</button>
+            </p>
+        </form>
+
+        <hr>
+
+        <!-- SEÇÃO DE INFORMAÇÕES DE CONTATO DIRETO -->
+        <section>
+            <h2>Canais de Contato Direto &amp; Redes Oficiais</h2>
+            <address>
+                <p>
+                    <strong>Assessoria de Fãs e Comunicação:</strong><br>
+                    E-mail Direto: <a href="mailto:contato.foofighters@fanclub.org">contato.foofighters@fanclub.org</a><br>
+                    Endereço Oficial do Estúdio: Studio 606 &mdash; Northridge, Los Angeles, Califórnia &mdash; EUA.
+                </p>
+            </address>
+
+            <p><b>Links Oficiais Externos da Banda:</b></p>
+            <ul>
+                <li>
+                    <a href="https://foofighters.com" target="_blank">Website Oficial Internacional (foofighters.com)</a>
+                </li>
+                <li>
+                    <a href="https://www.youtube.com/channel/UCi2KNsWPBM3n_6081k9g3Qw" target="_blank">Canal Oficial no YouTube</a>
+                </li>
+                <li>
+                    <a href="https://open.spotify.com/artist/7jy3rLJdDQY21OgRLCZ9sD" target="_blank">Perfil Oficial no Spotify</a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/foofighters/" target="_blank">Instagram Oficial (@foofighters)</a>
+                </li>
+            </ul>
+        </section>
+
+        <hr>
+
+        <!-- PERGUNTAS FREQUENTES (FAQ) -->
+        <section>
+            <h2>Perguntas Frequentes (FAQ)</h2>
+            
+            <details>
+                <summary><b>1. Como garantir que estou comprando ingressos oficiais?</b></summary>
+                <p>
+                    Sempre utilize os links de ticketerias credenciadas disponibilizados diretamente na página de agenda deste site ou no portal oficial da banda. Nunca adquira ingressos de cambistas ou sites secundários não autorizados.
+                </p>
+            </details>
+
+            <details>
+                <summary><b>2. O fã-clube realiza encontros ou sorteios de Meet &amp; Greet?</b></summary>
+                <p>
+                    Sim! Os membros cadastrados no formulário acima participam de promoções e comunicados antecipados de pré-vendas exclusivas de ingressos em turnês mundiais.
+                </p>
+            </details>
+
+            <details>
+                <summary><b>3. Onde encontrar produtos de merchandising oficial?</b></summary>
+                <p>
+                    Camisetas, discos de vinil, palhetas e pôsteres exclusivos podem ser adquiridos na loja virtual internacional com entrega no Brasil pelo site oficial.
+                </p>
+            </details>
+        </section>
+    </main>
+
+    <hr>
+
+    <!-- RODAPÉ -->
+    <footer>
+        <nav>
+            <p>
+                <b>Mapa do Site:</b>
+                [ <a href="index.html">Início</a> ] |
+                [ <a href="historia.html">História</a> ] |
+                [ <a href="trilha.html">Discografia</a> ] |
+                [ <a href="news.html">Notícias</a> ] |
+                [ <a href="agenda.html">Agenda de Shows</a> ] |
+                [ <b>Contato</b> ]
+            </p>
+        </nav>
+        <p>
+            <small>
+                Projeto 1 &mdash; Fundamentos de Programação para a Web (Cursos Técnicos - IFSC Câmpus Palhoça Bilíngue).<br>
+                Professora: Elisa Maria Pivetta. Desenvolvido estritamente com <strong>HTML puro (sem CSS)</strong>.
+            </small>
+        </p>
+        <p>
+            <a href="#topo">Subir para o topo da página &uarr;</a>
+        </p>
+    </footer>
+</body>
+</html>
