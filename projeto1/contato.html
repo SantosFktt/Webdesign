@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
     <title>Foo Fighters - Contato | Projeto 1</title>
 </head>
 <body>
@@ -197,28 +198,38 @@
         <hr>
 
         <!-- PERGUNTAS FREQUENTES (FAQ) -->
+        <!-- PERGUNTAS FREQUENTES (FAQ) -->
         <section>
-            <h2>Perguntas Frequentes (FAQ)</h2>
-            
+            <h2>Perguntas e Respostas sobre o Desenvolvimento do Site</h2>
+
             <details>
-                <summary><b>1. Como garantir que estou comprando ingressos oficiais?</b></summary>
-                <p>
-                    Sempre utilize os links de ticketerias credenciadas disponibilizados diretamente na página de agenda deste site ou no portal oficial da banda. Nunca adquira ingressos de cambistas ou sites secundários não autorizados.
-                </p>
+                <summary><b>1. Quais são as seis páginas do projeto?</b></summary>
+                <p>As páginas são: Início (<code>index.html</code>), História (<code>historia.html</code>), Discografia (<code>trilha.html</code>), Notícias (<code>news.html</code>), Agenda (<code>agenda.html</code>) e Contato/FAQ (<code>contato.html</code>).</p>
             </details>
 
             <details>
-                <summary><b>2. O fã-clube realiza encontros ou sorteios de Meet &amp; Greet?</b></summary>
-                <p>
-                    Sim! Os membros cadastrados no formulário acima participam de promoções e comunicados antecipados de pré-vendas exclusivas de ingressos em turnês mundiais.
-                </p>
+                <summary><b>2. Como os links internos foram implementados?</b></summary>
+                <p>O menu principal e o mapa no rodapé aparecem nas seis páginas, permitindo navegação consistente entre todos os arquivos HTML do projeto.</p>
             </details>
 
             <details>
-                <summary><b>3. Onde encontrar produtos de merchandising oficial?</b></summary>
-                <p>
-                    Camisetas, discos de vinil, palhetas e pôsteres exclusivos podem ser adquiridos na loja virtual internacional com entrega no Brasil pelo site oficial.
-                </p>
+                <summary><b>3. Qual link externo confiável foi usado?</b></summary>
+                <p>Foi utilizado o site oficial da banda: <a href="https://foofighters.com" target="_blank" rel="noopener noreferrer">foofighters.com</a>, além de outros links externos de referência.</p>
+            </details>
+
+            <details>
+                <summary><b>4. Onde está o link âncora (bookmark)?</b></summary>
+                <p>Cada página possui âncora no topo (id <code>topo</code>) e um link "Subir para o topo" no rodapé, demonstrando navegação dentro da mesma página.</p>
+            </details>
+
+            <details>
+                <summary><b>5. Como foram usadas imagens, áudio e vídeo?</b></summary>
+                <p>As imagens locais ficam em <code>imagens/</code> com textos <code>alt</code> descritivos. O áudio local em <code>audios/amostra-rock.wav</code> é exibido com <code>&lt;audio controls&gt;</code> na página inicial. O vídeo local em <code>videos/apresentacao-banda.mp4</code> é exibido com <code>&lt;video controls&gt;</code> na página Agenda, ambos com texto de fallback acessível.</p>
+            </details>
+
+            <details>
+                <summary><b>6. Onde aparecem listas ordenadas e não ordenadas?</b></summary>
+                <p>Listas ordenadas (<code>&lt;ol&gt;</code>) e não ordenadas (<code>&lt;ul&gt;</code>) são usadas em várias páginas, como História e Agenda, para organizar cronologia, integrantes e orientações ao público.</p>
             </details>
         </section>
     </main>
@@ -241,7 +252,7 @@
         <p>
             <small>
                 Projeto 1 &mdash; Fundamentos de Programação para a Web (Cursos Técnicos - IFSC Câmpus Palhoça Bilíngue).<br>
-                Professora: Elisa Maria Pivetta. Desenvolvido estritamente com <strong>HTML puro (sem CSS)</strong>.
+                Professora: Elisa Maria Pivetta. Desenvolvido com <strong>HTML + CSS</strong> para fins acadêmicos.
             </small>
         </p>
         <p>
